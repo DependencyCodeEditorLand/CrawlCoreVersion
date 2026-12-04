@@ -13,12 +13,12 @@
   "license": "ISC",
   "dependencies": {
     "dotenv": "^16.4.5",
-    "lodash-es": "^4.17.21",
+    "lodash-es": "^4.18.1",
     "semver": "^7.6.3",
-    "toml": "^3.0.0",
-    "yaml": "^2.5.0",
-    "zod": "^3.23.8",
-    "zx": "^8.1.4"
+    "toml": "^5.0.1",
+    "yaml": "^2.8.3",
+    "zod": "^4.6.6",
+    "zx": "^8.8.5"
   },
   "devDependencies": {
     "@types/lodash-es": "^4.17.12",
